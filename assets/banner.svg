@@ -1,0 +1,83 @@
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="340" rx="16" fill="url(#bg-grad)"/>
+  <rect width="1200" height="340" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="90" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;270;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;130;90" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="240" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="240;190;240" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Signature Pen Stroke in Background -->
+  <path d="M 760 270 C 810 210, 860 295, 915 245 C 960 205, 1005 280, 1065 235 C 1095 212, 1125 245, 1150 230"
+        fill="none" stroke="url(#accent-grad)" stroke-width="3" stroke-linecap="round" stroke-opacity="0.45"
+        stroke-dasharray="500" stroke-dashoffset="500">
+    <animate attributeName="stroke-dashoffset" values="500;0;0;500" dur="6s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Foreground Content (Always on Top) -->
+  <g id="foreground">
+    <!-- Top Accent Bar -->
+    <rect x="70" y="62" width="64" height="5" rx="2.5" fill="url(#accent-grad)"/>
+
+    <!-- Title -->
+    <text x="70" y="118" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+          font-size="40" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Document Signing
+    </text>
+    <text x="70" y="166" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+          font-size="36" font-weight="700" fill="url(#accent-grad)" letter-spacing="-0.5">
+      &amp; E-Signature Platforms
+    </text>
+
+    <!-- Subtitle -->
+    <text x="70" y="210" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+          font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Projects for Electronic Signatures, PKI &amp; PDF Workflows
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(70, 245)">
+      <rect x="0" y="0" width="145" height="34" rx="17" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="72.5" y="22" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">PAdES / XAdES</text>
+
+      <rect x="160" y="0" width="145" height="34" rx="17" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="232.5" y="22" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">eIDAS &amp; ESIGN</text>
+
+      <rect x="320" y="0" width="130" height="34" rx="17" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="385" y="22" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Self-Hosted</text>
+
+      <rect x="465" y="0" width="160" height="34" rx="17" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="545" y="22" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">PKI &amp; Audit Trails</text>
+    </g>
+  </g>
+</svg>
