@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[DocuSign](https://docusign.com)**  
-
-  Industry-standard electronic signature and Intelligent Agreement Management platform offering multi-party routing, bulk send, SMS/ID verification, REST APIs, and tamper-evident Certificates of Completion.
-
-
-
-- **[Dropbox Sign (formerly HelloSign)](https://dropbox.com)**  
-
-  Developer-friendly e-signature platform known for its clean web UI, white-label embedded signing iframes, reusable templates, and seamless Google Workspace/Dropbox integration.
-
-
-
-- **[PandaDoc](https://pandadoc.com)**  
-
-  All-in-one proposal, contract, and electronic signature platform enabling sales and operations teams to build interactive pricing tables, negotiate redlines, and collect payments upon signing.
-
-
-
-- **[Adobe Acrobat Sign](https://adobe.com)**  
-
-  Enterprise e-signature solution tightly integrated with Adobe Acrobat and Microsoft 365, supporting cloud-based digital signatures (PAdES), government ID verification, and compliance workflows.
-
-
-
-- **[SignNow (airSlate)](https://signnow.com)**  
-
-  Flexible electronic signature and workflow automation platform providing mobile signing apps, conditional fields, team templates, and HIPAA/SOC 2 compliance.
-
-
-
-- **[SignWell](https://signwell.com)**  
-
-  Streamlined electronic signature SaaS tailored for small businesses and developers offering fast PDF signing, automated reminders, audit reports, and straightforward API pricing.
-
-
-
-- **[BoldSign (Syncfusion)](https://boldsign.com)**  
-
-  Enterprise-grade electronic signature software and API platform featuring customizable branding, multi-language support, bulk links, and granular team permissions.
-
-
-
-- **[Zoho Sign](https://zoho.com)**  
-
-  Cloud digital signature app integrated across the Zoho ecosystem supporting blockchain timestamping, Aadhaar eSign / regional trust service providers, and automated webhooks.
-
-
-
-- **[Yousign](https://yousign.com)**  
-
-  European eIDAS-certified electronic signature platform offering simple, advanced, and qualified electronic signatures (QES) with strict GDPR data residency.
-
-
-
-- **[OneSpan Sign](https://onespan.com)**  
-
-  High-assurance e-signature and identity verification solution trusted by banking, insurance, and government institutions for white-labeled, audit-rich digital agreements.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Adobe Acrobat Sign](https://adobe.com)** | Enterprise e-signature solution tightly integrated with Adobe Acrobat and Microsoft 365, supporting cloud-based digital signatures (PAdES), government ID verification, and compliance workflows. | **$14.99/mo** (Acrobat Standard Individual, annual); **$16.99/user/mo** (Teams) | **7-day free trial** (Acrobat Pro); free Adobe account limited to **2 signature requests per 30 days** | **~$26.64B** annual revenue (~$77B–$80B market cap, Adobe Inc.) |
+| **[DocuSign](https://docusign.com)** | Industry-standard electronic signature and Intelligent Agreement Management platform offering multi-party routing, bulk send, SMS/ID verification, REST APIs, and tamper-evident Certificates of Completion. | **$10/mo** (Personal, billed annually; $15/mo monthly) | **14-day free trial** (no credit card required, restricted trial envelope pool); 0 free sending envelopes after trial | **~$3.22B** annual revenue (~$15B–$15.5B market cap) |
+| **[Dropbox Sign (formerly HelloSign)](https://dropbox.com)** | Developer-friendly e-signature platform known for its clean web UI, white-label embedded signing iframes, reusable templates, and seamless Google Workspace/Dropbox integration. | **$15/user/mo** (Essentials, billed annually) | **Free forever:** **3 signature requests per 30 days**, unlimited self-signing | **~$2.53B** annual revenue (~$8.5B–$9B market cap, Dropbox Inc.) |
+| **[Zoho Sign](https://zoho.com)** | Cloud digital signature app integrated across the Zoho ecosystem supporting blockchain timestamping, Aadhaar eSign / regional trust service providers, and automated webhooks. | **$10/user/mo** (Standard, billed annually) | **Free forever:** **1 user**, **5 envelopes/month** | **~$1.4B** annual revenue (Zoho Corporation, private) |
+| **[SignNow (airSlate)](https://signnow.com)** | Flexible electronic signature and workflow automation platform providing mobile signing apps, conditional fields, team templates, and HIPAA/SOC 2 compliance. | **$8/user/mo** (Business, billed annually; $20/mo monthly) | **7-day free trial** (10 signature invites, 50 docs/24h) | **~$200M+ ARR** ($1.25B valuation, airSlate) |
+| **[OneSpan Sign](https://onespan.com)** | High-assurance e-signature and identity verification solution trusted by banking, insurance, and government institutions for white-labeled, audit-rich digital agreements. | **$20–$22/user/mo** (Professional, billed annually) | **30-day free trial** (Professional plan); unlimited-time **free developer sandbox** (watermarked, non-binding) | **~$243M** annual revenue (~$900M–$920M market cap, OneSpan Inc.) |
+| **[PandaDoc](https://pandadoc.com)** | All-in-one proposal, contract, and electronic signature platform enabling sales and operations teams to build interactive pricing tables, negotiate redlines, and collect payments upon signing. | **$19/user/mo** (Starter, billed annually; $35/mo monthly) | **Free forever:** **5 documents/month**, max **2 recipients/doc**, 5 templates | **~$100M+ ARR** ($1B valuation) |
+| **[BoldSign (Syncfusion)](https://boldsign.com)** | Enterprise-grade electronic signature software and API platform featuring customizable branding, multi-language support, bulk links, and granular team permissions. | **$5/user/mo** (Growth, billed annually) | **Free forever:** **1 user**, **25 envelopes/month** (5/mo for personal email domains), 2 templates | **~$100M–$200M+** est. annual revenue (Syncfusion, private) |
+| **[Yousign](https://yousign.com)** | European eIDAS-certified electronic signature platform offering simple, advanced, and qualified electronic signatures (QES) with strict GDPR data residency. | **€9/mo** (One, billed annually) | **Free forever:** **1 user**, **2 signature requests/month** (up to 5 signers each); **14-day free trial** for paid plans | **Private** ($30M+ Series A funding) |
+| **[SignWell](https://signwell.com)** | Streamlined electronic signature SaaS tailored for small businesses and developers offering fast PDF signing, automated reminders, audit reports, and straightforward API pricing. | **$10–$12/mo** (Light, billed annually; $12–$15/mo monthly) | **Free forever:** **1 sender**, **3 documents/month**, 1 template (watermarked) | **~$5M** est. ARR (bootstrapped, private) |
 
 
 
