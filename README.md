@@ -59,75 +59,75 @@ The global electronic signature market is estimated at **$16.8 billion–$17.8 b
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.
+Sorted by GitHub_Stars (descending). Click any Stars_Badge to view the repository's stargazers.
 
-- **[Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)** [![GitHub stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white)](https://github.com/Stirling-Tools/Stirling-PDF/stargazers)  
+- **[Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)** [![GitHub_Stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white)](https://github.com/Stirling-Tools/Stirling-PDF/stargazers)  
   Comprehensive self-hosted web PDF manipulation suite featuring built-in certificate-based digital signing, signature verification, redaction, and flattening tools.
 
-- **[PDF.js (Mozilla)](https://github.com/mozilla/pdf.js)** [![GitHub stars](https://img.shields.io/github/stars/mozilla/pdf.js?style=social&color=white)](https://github.com/mozilla/pdf.js/stargazers)  
+- **[PDF.js (Mozilla)](https://github.com/mozilla/pdf.js)** [![GitHub_Stars](https://img.shields.io/github/stars/mozilla/pdf.js?style=social&color=white)](https://github.com/mozilla/pdf.js/stargazers)  
   Industry-standard open-source web PDF renderer used inside Documenso, DocuSeal, and OpenSign to display documents and capture signature coordinates.
 
-- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Leading self-hosted open-source document management system widely paired with e-signature tools to OCR-index, tag, and immutably archive executed agreements.
 
-- **[DocuSeal](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[DocuSeal](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   Fast, mobile-optimized open-source document signing and PDF form-filling platform written in Ruby allowing users to create reusable templates, collect e-signatures, and embed signing forms.
 
-- **[Documenso](https://github.com/documenso/documenso)** [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+- **[Documenso](https://github.com/documenso/documenso)** [![GitHub_Stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
   Flagship open-source, self-hostable DocuSign alternative built with TypeScript, Next.js, and PostgreSQL featuring PDF field placement, multi-recipient workflows, PKI signing, and public APIs.
 
-- **[Gotenberg](https://github.com/gotenberg/gotenberg)** [![GitHub stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers)  
+- **[Gotenberg](https://github.com/gotenberg/gotenberg)** [![GitHub_Stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers)  
   Docker-powered stateless open-source API microservice converting HTML, Markdown, and Office contracts into archival PDF/A documents ready for cryptographic signing.
 
-- **[Signature Pad (`szimek/signature_pad`)](https://github.com/szimek/signature_pad)** [![GitHub stars](https://img.shields.io/github/stars/szimek/signature_pad?style=social&color=white)](https://github.com/szimek/signature_pad/stargazers)  
+- **[Signature Pad (`szimek/signature_pad`)](https://github.com/szimek/signature_pad)** [![GitHub_Stars](https://img.shields.io/github/stars/szimek/signature_pad?style=social&color=white)](https://github.com/szimek/signature_pad/stargazers)  
   Popular, zero-dependency open-source HTML5 Canvas JavaScript library for capturing smooth, pressure-sensitive handwritten vector signatures in web and mobile apps.
 
-- **[Step-CA (`smallstep/certificates`)](https://github.com/smallstep/certificates)** [![GitHub stars](https://img.shields.io/github/stars/smallstep/certificates?style=social&color=white)](https://github.com/smallstep/certificates/stargazers)  
+- **[Step-CA (`smallstep/certificates`)](https://github.com/smallstep/certificates)** [![GitHub_Stars](https://img.shields.io/github/stars/smallstep/certificates?style=social&color=white)](https://github.com/smallstep/certificates/stargazers)  
   Modern, developer-friendly open-source private Certificate Authority for issuing short-lived X.509 certificates to sign documents, webhooks, and artifacts automatically.
 
-- **[pdf-lib](https://github.com/Hopding/pdf-lib)** [![GitHub stars](https://img.shields.io/github/stars/Hopding/pdf-lib?style=social&color=white)](https://github.com/Hopding/pdf-lib/stargazers)  
+- **[pdf-lib](https://github.com/Hopding/pdf-lib)** [![GitHub_Stars](https://img.shields.io/github/stars/Hopding/pdf-lib?style=social&color=white)](https://github.com/Hopding/pdf-lib/stargazers)  
   Modern open-source TypeScript/JavaScript library for creating, modifying, filling AcroForms, and embedding visual signature images into PDFs in Node.js and browsers.
 
-- **[OpenSign](https://github.com/OpenSignLabs/OpenSign)** [![GitHub stars](https://img.shields.io/github/stars/OpenSignLabs/OpenSign?style=social&color=white)](https://github.com/OpenSignLabs/OpenSign/stargazers)  
+- **[OpenSign](https://github.com/OpenSignLabs/OpenSign)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenSignLabs/OpenSign?style=social&color=white)](https://github.com/OpenSignLabs/OpenSign/stargazers)  
   Feature-rich open-source electronic signature platform offering free self-hosted and cloud deployment, bulk send, reusable templates, PDF cryptographic hashing, and completion certificates.
 
-- **[pdfme](https://github.com/pdfme/pdfme)** [![GitHub stars](https://img.shields.io/github/stars/pdfme/pdfme?style=social&color=white)](https://github.com/pdfme/pdfme/stargazers)  
+- **[pdfme](https://github.com/pdfme/pdfme)** [![GitHub_Stars](https://img.shields.io/github/stars/pdfme/pdfme?style=social&color=white)](https://github.com/pdfme/pdfme/stargazers)  
   TypeScript-based open-source PDF generator and visual template designer with React UI, ideal for building custom contract generation and signature placement workflows.
 
-- **[SignuDoc (`nyllon-software/signudoc`)](https://github.com/nyllon-software/signudoc)** [![GitHub stars](https://img.shields.io/github/stars/nyllon-software/signudoc?style=social&color=white)](https://github.com/nyllon-software/signudoc/stargazers)  
+- **[SignuDoc (`nyllon-software/signudoc`)](https://github.com/nyllon-software/signudoc)** [![GitHub_Stars](https://img.shields.io/github/stars/nyllon-software/signudoc?style=social&color=white)](https://github.com/nyllon-software/signudoc/stargazers)  
   Clean, lightweight open-source self-hosted document signing application designed for straightforward PDF upload, signature placement, and secure client signing links.
 
-- **[Docxtemplater](https://github.com/open-xml-templating/docxtemplater)** [![GitHub stars](https://img.shields.io/github/stars/open-xml-templating/docxtemplater?style=social&color=white)](https://github.com/open-xml-templating/docxtemplater/stargazers)  
+- **[Docxtemplater](https://github.com/open-xml-templating/docxtemplater)** [![GitHub_Stars](https://img.shields.io/github/stars/open-xml-templating/docxtemplater?style=social&color=white)](https://github.com/open-xml-templating/docxtemplater/stargazers)  
   Widely used open-source template engine for generating dynamic Word (`.docx`) and PowerPoint agreements from JSON data prior to PDF conversion and signing.
 
-- **[DSS (Digital Signature Services - European Commission)](https://github.com/esig/dss)** [![GitHub stars](https://img.shields.io/github/stars/esig/dss?style=social&color=white)](https://github.com/esig/dss/stargazers)  
+- **[DSS (Digital Signature Services - European Commission)](https://github.com/esig/dss)** [![GitHub_Stars](https://img.shields.io/github/stars/esig/dss?style=social&color=white)](https://github.com/esig/dss/stargazers)  
   Official open-source Java library maintained by the European Commission for creating and validating eIDAS-compliant AdES signatures (PAdES, XAdES, CAdES, JAdES).
 
-- **[Docassemble](https://github.com/jhpyle/docassemble)** [![GitHub stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
+- **[Docassemble](https://github.com/jhpyle/docassemble)** [![GitHub_Stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
   Free, open-source expert system for guided interviews and legal document assembly capable of generating dynamic DOCX/PDF contracts and collecting electronic signatures.
 
-- **[EJBCA Community (Keyfactor)](https://github.com/Keyfactor/ejbca-ce)** [![GitHub stars](https://img.shields.io/github/stars/Keyfactor/ejbca-ce?style=social&color=white)](https://github.com/Keyfactor/ejbca-ce/stargazers)  
+- **[EJBCA Community (Keyfactor)](https://github.com/Keyfactor/ejbca-ce)** [![GitHub_Stars](https://img.shields.io/github/stars/Keyfactor/ejbca-ce?style=social&color=white)](https://github.com/Keyfactor/ejbca-ce/stargazers)  
   Full-featured open-source Public Key Infrastructure (PKI) Certificate Authority used to issue internal X.509 signing certificates for organizational document signing workflows.
 
-- **[OpenPDFSign](https://github.com/open-pdf-sign/open-pdf-sign)** [![GitHub stars](https://img.shields.io/github/stars/open-pdf-sign/open-pdf-sign?style=social&color=white)](https://github.com/open-pdf-sign/open-pdf-sign/stargazers)  
+- **[OpenPDFSign](https://github.com/open-pdf-sign/open-pdf-sign)** [![GitHub_Stars](https://img.shields.io/github/stars/open-pdf-sign/open-pdf-sign?style=social&color=white)](https://github.com/open-pdf-sign/open-pdf-sign/stargazers)  
   Easy-to-use open-source Java CLI and Docker microservice for digitally signing PDF documents with X.509 certificates, visual signature stamps, and TSA timestamping.
 
-- **[LibreSign (Nextcloud App)](https://github.com/LibreSign/libresign)** [![GitHub stars](https://img.shields.io/github/stars/LibreSign/libresign?style=social&color=white)](https://github.com/LibreSign/libresign/stargazers)  
+- **[LibreSign (Nextcloud App)](https://github.com/LibreSign/libresign)** [![GitHub_Stars](https://img.shields.io/github/stars/LibreSign/libresign?style=social&color=white)](https://github.com/LibreSign/libresign/stargazers)  
   Open-source digital signature application integrated directly into Nextcloud Hub supporting PKI X.509 certificates, ICP-Brasil/PAdES standards, and multi-party signing requests.
 
-- **[pyHanko](https://github.com/MatthiasValvekens/pyHanko)** [![GitHub stars](https://img.shields.io/github/stars/MatthiasValvekens/pyHanko?style=social&color=white)](https://github.com/MatthiasValvekens/pyHanko/stargazers)  
+- **[pyHanko](https://github.com/MatthiasValvekens/pyHanko)** [![GitHub_Stars](https://img.shields.io/github/stars/MatthiasValvekens/pyHanko?style=social&color=white)](https://github.com/MatthiasValvekens/pyHanko/stargazers)  
   Powerful open-source Python library and CLI for applying, inspecting, and validating PAdES, LTV (Long-Term Validation), and PKCS#11 HSM cryptographic digital signatures on PDF files.
 
-- **[JSignPdf](https://github.com/intoolswetrust/jsignpdf)** [![GitHub stars](https://img.shields.io/github/stars/intoolswetrust/jsignpdf?style=social&color=white)](https://github.com/intoolswetrust/jsignpdf/stargazers)  
+- **[JSignPdf](https://github.com/intoolswetrust/jsignpdf)** [![GitHub_Stars](https://img.shields.io/github/stars/intoolswetrust/jsignpdf?style=social&color=white)](https://github.com/intoolswetrust/jsignpdf/stargazers)  
   Mature, cross-platform open-source Java desktop and command-line application for adding cryptographic digital signatures and visible stamps to PDF documents.
 
-- **[SignServer (Keyfactor / PrimeKey Community)](https://github.com/Keyfactor/signserver-ce)** [![GitHub stars](https://img.shields.io/github/stars/Keyfactor/signserver-ce?style=social&color=white)](https://github.com/Keyfactor/signserver-ce/stargazers)  
+- **[SignServer (Keyfactor / PrimeKey Community)](https://github.com/Keyfactor/signserver-ce)** [![GitHub_Stars](https://img.shields.io/github/stars/Keyfactor/signserver-ce?style=social&color=white)](https://github.com/Keyfactor/signserver-ce/stargazers)  
   Enterprise-grade open-source server-side signing engine providing centralized PKI and HSM-backed digital signatures for PDFs, XML invoices, code, and timestamps.
 
-- **[Nextcloud Forms](https://github.com/nextcloud/forms)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/forms?style=social&color=white)](https://github.com/nextcloud/forms/stargazers)  
+- **[Nextcloud Forms](https://github.com/nextcloud/forms)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/forms?style=social&color=white)](https://github.com/nextcloud/forms/stargazers)  
   Self-hosted intake forms and workflow tool used to collect counterparty details before generating contracts for signature.
 
-- **[AutoFirma (Spanish Government / eIDAS Open Source)](https://github.com/ctt-gob-es/clienteafirma)** [![GitHub stars](https://img.shields.io/github/stars/ctt-gob-es/clienteafirma?style=social&color=white)](https://github.com/ctt-gob-es/clienteafirma/stargazers)  
+- **[AutoFirma (Spanish Government / eIDAS Open Source)](https://github.com/ctt-gob-es/clienteafirma)** [![GitHub_Stars](https://img.shields.io/github/stars/ctt-gob-es/clienteafirma?style=social&color=white)](https://github.com/ctt-gob-es/clienteafirma/stargazers)  
   Open-source desktop and browser-invoked digital signature suite supporting smart cards, hardware tokens, and local PKCS#12 certificates for official citizen/enterprise signing.
 
 ---
@@ -147,3 +147,12 @@ If you found this curated list helpful:
 - 🍴 **Fork** it to customize your own list or contribute new platforms
 - 📢 **Share** it with your team, legal ops, or developer community
 - ☕ **Buy me a coffee / Sponsor** on GitHub: **[GitHub Sponsors](https://github.com/sponsors/ishandutta2007)**
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Document-Signing-E-Signature-Platforms&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Document-Signing-E-Signature-Platforms_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Document-Signing-E-Signature-Platforms_growth.svg">
+  </picture>
+</a>
